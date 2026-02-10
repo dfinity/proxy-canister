@@ -12,7 +12,7 @@ publish = false                                          # don't publish to crat
 
 [workspace.dependencies]
 candid = "0.10"
-ic-cdk = "0.18"
+ic-cdk = "0.19"
 serde = "1"
 serde_bytes = "0.11"
 
