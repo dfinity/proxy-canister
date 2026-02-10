@@ -15,3 +15,10 @@ candid = "0.10"
 ic-cdk = "0.18"
 serde = "1"
 serde_bytes = "0.11"
+
+[profile.canister-release]
+inherits = "release"
+debug = false
+panic = "abort"
+lto = true
+opt-level = 'z'
